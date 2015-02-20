@@ -9,3 +9,8 @@ openssl req \
 openssl pkcs12 -export \
   -out mycert.pfx -in mycert.pem \
   -name "My Certificate"
+
+Create .cer
+
+openssl x509 -inform pem -in mycert.pem -outform der -out mycert.cer
+ 
